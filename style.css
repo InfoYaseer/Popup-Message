@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+}
+
+/* Main Container */
+.container{
+    max-width: 1100px;
+    height: 100vh;
+    margin: auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* Submit Button */
+.btn{
+    padding:14px 60px;
+    background:#ffffff;
+    color:#4f46e5;
+    border:none;
+    font-size:20px;
+    border-radius:50px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* Popup Box */
+.popup{
+    width:380px;
+    background:#fff;
+    border-radius:12px;
+    position:absolute;
+    top:0%;
+    left:50%;
+    transform:translate(-50%, -50%) scale(0.1);
+    text-align:center;
+    padding:0 30px 30px;
+    color:#333;
+    visibility:hidden;
+    transition:0.4s;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.open-popup{
+    visibility:visible;
+    top:50%;
+    transform:translate(-50%, -50%) scale(1);
+}
+
+/* Popup Image */
+.popup img{
+    width:90px;
+    margin-top:-45px;
+}
+
+/* Popup Text */
+.popup h2{
+    font-size:28px;
+    margin:20px 0 10px;
+}
+
+.popup p{
+    font-size:15px;
+    color:#555;
+}
+
+/* Popup Button */
+.popup button{
+    width:100%;
+    margin-top:30px;
+    padding:12px;
+    background:#4f46e5;
+    color:#fff;
+    border:none;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 500px){
+    .popup{
+        width:90%;
+        padding:0 20px 25px;
+    }
+
+    .btn{
+        padding:12px 40px;
+        font-size:18px;
+    }
+}
